@@ -1,6 +1,6 @@
 import cssImg from "../assets/css.svg";
 import gitIm from "../assets/git.svg";
-import htmlImg from "../assets/html .svg";
+import htmlImg from "../assets/html.svg";
 import JavascriptImg from "../assets/javascript.svg";
 import wordpress from "../assets/wordpress.svg";
 import reactImg from "../assets/react.svg";
